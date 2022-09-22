@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -131,4 +130,5 @@ dmypy.json
 # Pycharm
 .idea/
 *.iml
-.vscode/
+config.bat
+node_modules
